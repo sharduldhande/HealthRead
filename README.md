@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is an open source academic / portfolio project to demonstrate iOS and on-device ML development skills.
+
 # HealthRead
 
 **Full-stack, privacy-first iOS health logger combining real-time on-device CoreML detection, glare-aware frame selection, multi-model vision failover, and a zero-secret App-Attested AWS backend.**
